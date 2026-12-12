@@ -133,11 +133,14 @@ nav {
   margin-top: clamp(26px, 4.2vh, 44px);
   font-size: clamp(1rem, 1.26vw, 1.16rem);
   font-weight: 520;
-  fill: currentColor;
 }
 
 nav a {
   gap: 10px;
+}
+
+nav a > svg:not(.arrow) {
+  fill: currentColor;
 }
 
 nav .arrow {
